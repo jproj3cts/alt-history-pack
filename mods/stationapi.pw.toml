@@ -1,0 +1,8 @@
+name = "Station API"
+filename = "StationAPI-2.0.0-alpha.6.5.jar"
+side = "both"
+
+[download]
+url = "https://maven.glass-launcher.net/releases/net/modificationstation/StationAPI/2.0.0-alpha.6.5/StationAPI-2.0.0-alpha.6.5.jar"
+hash-format = "sha256"
+hash = "2f398b25df588026bc9a53d3fcca7e55a449e5aeda670023f3ccd6acab2a1978"

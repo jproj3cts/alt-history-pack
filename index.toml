@@ -1,0 +1,14 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/alt-history-mc-0.1.0.jar"
+hash = "c99af2e9ce1b200bb995063e15a56466de7c979ba34bcca0459b012de0ff3212"
+
+[[files]]
+file = "mods/stationapi.pw.toml"
+hash = "5e14806a346a673f4ee90a4e8487d4c3ed0b082841a47397848364e30f280df9"
+metafile = true
+
+[[files]]
+file = "runtime.json"
+hash = "a3da5dd9d9b5b198649165c53162151bf74528ee38374f0a3ddf16036703e075"

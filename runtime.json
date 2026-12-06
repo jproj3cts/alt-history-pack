@@ -1,0 +1,223 @@
+{
+  "formatVersion": 1,
+  "minecraft": "b1.7.3",
+  "mainClass": {
+    "client": "net.fabricmc.loader.impl.launch.knot.KnotClient",
+    "server": "net.fabricmc.loader.impl.launch.knot.KnotServer"
+  },
+  "mappingNamespace": {
+    "client": "client",
+    "server": "server"
+  },
+  "game": {
+    "client": {
+      "url": "https://launcher.mojang.com/v1/objects/43db9b498cb67058d2e12d394e6507722e71bb45/client.jar",
+      "sha1": "43db9b498cb67058d2e12d394e6507722e71bb45",
+      "size": 1465375
+    },
+    "server": {
+      "url": "https://files.betacraft.uk/server-archive/beta/b1.7.3.jar",
+      "sha1": "2f90dc1cb5ca7e9d71786801b307390a67fcf954",
+      "size": 503100
+    }
+  },
+  "libraries": {
+    "common": [
+      {
+        "url": "https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar",
+        "sha1": "354dfaa02d0552e11867f85dff7cdbfaf813ba3e",
+        "size": 1976502,
+        "path": "net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar",
+        "sha1": "ada2141c0cc52ee8f5c48cd5fa4ce0e794f22236",
+        "size": 126151,
+        "path": "org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar",
+        "sha1": "8d49f14d51f632cb1d87c88d1ceaf50db0d8af1b",
+        "size": 35140,
+        "path": "org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar",
+        "sha1": "4229e4c55fd8e01c23f9fe9884075cc628aacc50",
+        "size": 74840,
+        "path": "org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar",
+        "sha1": "e244332a17564c1d1572449399a842de35881be2",
+        "size": 51958,
+        "path": "org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar",
+        "sha1": "7bb9d450e8d4cbf9f9e04096c44bbfe7fba80b15",
+        "size": 95628,
+        "path": "org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+      },
+      {
+        "url": "https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar",
+        "sha1": "41c4a3984a80f4679e759fb9f495587acc5cdac7",
+        "size": 1540060,
+        "path": "net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar"
+      },
+      {
+        "url": "https://maven.glass-launcher.net/babric/babric/intermediary/b1.7.3/intermediary-b1.7.3-v2.jar",
+        "sha1": "5ddf1101f7016bed37a688eaa9ef79c4c31e81f0",
+        "size": 61288,
+        "path": "babric/intermediary/b1.7.3/intermediary-b1.7.3-v2.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar",
+        "sha1": "b02c125db8b6d295adf72ae6e71af5d83bce2370",
+        "size": 348513,
+        "path": "org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar",
+        "sha1": "7f6a261243ca767c7f38fd4b542bcde626c8894e",
+        "size": 1914666,
+        "path": "org/apache/logging/log4j/log4j-core/2.24.3/log4j-core-2.24.3.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-slf4j2-impl/2.24.3/log4j-slf4j2-impl-2.24.3.jar",
+        "sha1": "c3bda2dc612bfc780ad06c5acf5e0ffd55b770e5",
+        "size": 30133,
+        "path": "org/apache/logging/log4j/log4j-slf4j2-impl/2.24.3/log4j-slf4j2-impl-2.24.3.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar",
+        "sha1": "0172931663a09a1fa515567af5fbef00897d3c04",
+        "size": 69435,
+        "path": "org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar",
+        "sha1": "5e64ec7e056456bef3a4bc4c6fdaef71e8ab6318",
+        "size": 3041591,
+        "path": "com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar",
+        "sha1": "1dcf1de382a0bf95a3d8b0849546c88bac1292c9",
+        "size": 4617,
+        "path": "com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar",
+        "sha1": "b3add478d4382b78ea20b1671390a858002feb6c",
+        "size": 283367,
+        "path": "com/google/code/gson/gson/2.10.1/gson-2.10.1.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+        "sha1": "c6842c86792ff03b9f1d1fe2aab8dc23aa6c6f0e",
+        "size": 587402,
+        "path": "org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/commons-io/commons-io/2.11.0/commons-io-2.11.0.jar",
+        "sha1": "a2503f302b11ebde7ebc3df41daebe0e4eea3689",
+        "size": 327135,
+        "path": "commons-io/commons-io/2.11.0/commons-io-2.11.0.jar"
+      },
+      {
+        "url": "https://repo1.maven.org/maven2/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar",
+        "sha1": "3aab2116756442bf0d4cd1c089b24d34c3baa253",
+        "size": 334803,
+        "path": "org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar"
+      },
+      {
+        "url": "https://maven.glass-launcher.net/releases/me/carleslc/Simple-Yaml/1.8.4/Simple-Yaml-1.8.4.jar",
+        "sha1": "bc8186ab09137e5cb9424a2d039ab74d98fb72a3",
+        "size": 502171,
+        "path": "me/carleslc/Simple-Yaml/1.8.4/Simple-Yaml-1.8.4.jar"
+      },
+      {
+        "url": "https://maven.glass-launcher.net/releases/me/carleslc/Simple-Configuration/1.8.4/Simple-Configuration-1.8.4.jar",
+        "sha1": "ecef1eb336395bc80f520aef31ec14ddf05eceb9",
+        "size": 57999,
+        "path": "me/carleslc/Simple-Configuration/1.8.4/Simple-Configuration-1.8.4.jar"
+      }
+    ],
+    "client": [
+      {
+        "url": "https://maven.glass-launcher.net/babric/org/lwjgl/lwjgl/lwjgl/2.9.4-babric.1/lwjgl-2.9.4-babric.1.jar",
+        "sha1": "3cf0e66ef512a7320eb25d34dd87b402f6c068e5",
+        "size": 1077723,
+        "path": "org/lwjgl/lwjgl/lwjgl/2.9.4-babric.1/lwjgl-2.9.4-babric.1.jar"
+      },
+      {
+        "url": "https://maven.glass-launcher.net/babric/org/lwjgl/lwjgl/lwjgl_util/2.9.4-babric.1/lwjgl_util-2.9.4-babric.1.jar",
+        "sha1": "985500842d01f9325533c86b02a3bc152cbff601",
+        "size": 180592,
+        "path": "org/lwjgl/lwjgl/lwjgl_util/2.9.4-babric.1/lwjgl_util-2.9.4-babric.1.jar"
+      },
+      {
+        "url": "https://libraries.minecraft.net/net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar",
+        "sha1": "39c7796b469a600f72380316f6b1f11db6c2c7c4",
+        "size": 208338,
+        "path": "net/java/jinput/jinput/2.0.5/jinput-2.0.5.jar"
+      },
+      {
+        "url": "https://libraries.minecraft.net/net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar",
+        "sha1": "e12fe1fda814bd348c1579329c86943d2cd3c6a6",
+        "size": 7508,
+        "path": "net/java/jutils/jutils/1.0.0/jutils-1.0.0.jar"
+      }
+    ]
+  },
+  "natives": {
+    "windows": [
+      {
+        "url": "https://maven.glass-launcher.net/babric/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-windows.jar",
+        "sha1": "e4f0bfdb3d0c436c53cac5ac1fdf61ac5e7d8f45",
+        "size": 674816,
+        "path": "org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-windows.jar"
+      },
+      {
+        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar",
+        "sha1": "385ee093e01f587f30ee1c8a2ee7d408fd732e16",
+        "size": 155179,
+        "path": "net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-windows.jar"
+      }
+    ],
+    "linux": [
+      {
+        "url": "https://maven.glass-launcher.net/babric/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-linux.jar",
+        "sha1": "d64be007d5446346187bf11d28845b83f6f6ceb9",
+        "size": 599680,
+        "path": "org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-linux.jar"
+      },
+      {
+        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar",
+        "sha1": "7ff832a6eb9ab6a767f1ade2b548092d0fa64795",
+        "size": 10362,
+        "path": "net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-linux.jar"
+      }
+    ],
+    "osx": [
+      {
+        "url": "https://maven.glass-launcher.net/babric/org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-osx.jar",
+        "sha1": "c25add747e2d564cece97bdb783678573a8abbc6",
+        "size": 403463,
+        "path": "org/lwjgl/lwjgl/lwjgl-platform/2.9.4-babric.1/lwjgl-platform-2.9.4-babric.1-natives-osx.jar"
+      },
+      {
+        "url": "https://libraries.minecraft.net/net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar",
+        "sha1": "53f9c919f34d2ca9de8c51fc4e1e8282029a9232",
+        "size": 12186,
+        "path": "net/java/jinput/jinput-platform/2.0.5/jinput-platform-2.0.5-natives-osx.jar"
+      }
+    ]
+  },
+  "assetIndex": {
+    "url": "https://launchermeta.mojang.com/v1/packages/3d8e55480977e32acd9844e545177e69a52f594b/pre-1.6.json",
+    "sha1": "3d8e55480977e32acd9844e545177e69a52f594b",
+    "size": 74091
+  }
+}
