@@ -1,8 +1,8 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/alt-history-mc-0.4.1.jar"
-hash = "42ee71895349f32ea86c4bd48612463eac309eb72694f772c7860ec0b34cd126"
+file = "mods/alt-history-mc-0.4.2.jar"
+hash = "9679003db0a6bf6413b7d441c02fb2f35da92b377b0e20a7dfc33f76d3a2de75"
 
 [[files]]
 file = "mods/stationapi.pw.toml"
