@@ -1,12 +1,12 @@
 name = "Alt-History"
 author = "jproj3cts"
-version = "0.20.4"
+version = "0.20.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f27cddb3d7fb6e1889ecefe42fd4c611fce4121fdf99542893a8914dae8144ef"
+hash = "b689563ad7cc85e6902200f01f3e3775b1301a4491abaf018c5dcdce9fc6857f"
 
 [versions]
 minecraft = "b1.7.3"
